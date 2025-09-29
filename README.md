@@ -1,1 +1,1 @@
-# livraria_turma_b
+# https://github.com/soph-astronauta/livraria_turma_b
